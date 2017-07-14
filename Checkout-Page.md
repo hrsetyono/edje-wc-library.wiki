@@ -20,6 +20,8 @@ To change Top Banner, go to Pages > Checkout and upload it as Featured Image. Re
 
 ### 3. Add Legal link on Footer
 
-In footer are, you can find Copyright info. If you add these two Custom Fields: `checkout_privacy` and `checkout_tnc`, it will show additional links there.
+In footer area, you can find Copyright info. You can add Privacy Policy and Terms link there.
+
+Go to Pages > Checkout then add these two Custom Fields: `checkout_privacy` and `checkout_tnc`, it will be shown afterward.
 
 ![WC Edje - Legal Links](http://cdn.setyono.net/edjewoo/wch-legal-setting.jpg)
