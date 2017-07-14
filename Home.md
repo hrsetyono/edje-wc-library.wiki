@@ -13,7 +13,7 @@ We have got two features so far. Both of them are **automatically enabled** upon
 
 - Works on all theme.
 - Might not work with all plugins, we didn't modify any core functionality, we only changed the placement and add extra wrapper here and there.
-- If you want to add your own CSS, enqueue yours with priority of 1001 or more.
+- If you want to modify the CSS, enqueue yours with priority of 1001 or more.
   
   ```php
     add_action('wp_enqueue_scripts', 'my_enqueue_scripts', 1001);
